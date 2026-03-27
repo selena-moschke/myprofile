@@ -1,0 +1,104 @@
+body {
+  background-color: #f9f7f4;
+  font-family: Helvetica, sans-serif;
+  color: #4a4a4a;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.card-white {
+  background: white;
+  padding: 30px;
+  margin: 40px 0;
+  border-radius: 10px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card-white:hover {
+  transform: translateY(-5px);
+}
+
+#profile-card {
+  background-color: #fdfaf6;
+}
+
+.img-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#profile-pic {
+  border: 4px solid white;
+}
+
+h1, h2, h3 {
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #a68c7d;
+}
+
+a {
+  color: #a68c7d;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #6b5b53;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #e5ded6;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+#bio {
+  color: #6b5b53;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 20px;
+}
+
+.list-inline i {
+  font-size: 30px;
+  transition: 0.3s;
+}
+
+.list-inline i:hover {
+  transform: scale(1.2);
+  color: #6b5b53;
+}
+
+@media (max-width: 540px) {
+  .container {
+    max-width: 300px;
+  }
+  .img-circle {
+    width: 100px;
+    height: 100px;
+  }
+}
